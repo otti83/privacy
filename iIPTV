@@ -1,0 +1,50 @@
+プライバシーポリシー / Privacy Policy
+最終更新日：2025年11月9日 / Last Updated: November 9, 2025
+
+────────────────────────────
+
+【日本語】
+
+本アプリ（以下「本アプリ」といいます）は、ユーザーの個人情報を開発者独自に収集・保存・共有することは一切ありません。
+また、サードパーティ製の分析ツール、広告ネットワーク、または外部SDKも一切使用していません。
+
+ただし、Appleが提供する標準機能（例：App Store、クラッシュレポート、診断・使用状況の共有など）を通じて、自動的にデータが収集される場合があります。
+これらのデータはAppleによって管理・処理され、開発者は収集内容の詳細や個人を特定する情報にアクセスすることはできません。
+	1.	開発者による情報収集
+　本アプリは以下のような個人情報を一切収集・送信しません。
+　・氏名、メールアドレス、位置情報などの個人識別情報
+　・広告やマーケティング目的のデータ
+　・外部サーバーへの通信や行動トラッキング
+	2.	Appleによる自動的なデータ収集
+　Appleは、App StoreやiOSの標準機能を通じて、以下のような情報を自動的に収集する場合があります。
+　（例：デバイスモデル、OSバージョン、クラッシュログ、Appの使用時間など）
+　これらのデータはAppleのプライバシーポリシー（https://www.apple.com/jp/legal/privacy/）に基づいて管理されます。
+	3.	データの保存
+　本アプリの設定データやプレイリスト情報はすべてユーザーのデバイス内に保存され、外部サーバーに送信されることはありません。
+	4.	お問い合わせ
+　本アプリに関するお問い合わせは、App Storeのサポート情報欄または開発者の連絡先までお願いいたします。
+
+────────────────────────────
+
+【English】
+
+This application (“the App”) does not collect, store, or share any personal information on its own.
+It also does not use any third-party analytics tools, advertising networks, or external SDKs.
+
+However, certain data may be automatically and involuntarily collected by Apple through its standard platform features (such as App Store analytics, crash reporting, or usage diagnostics).
+These data are managed and processed by Apple, and the developer does not have access to personally identifiable details.
+	1.	Information Collected by the Developer
+　The App does not collect or transmit any of the following:
+　- Personally identifiable information (name, email, location, etc.)
+　- Advertising or marketing data
+　- Behavior tracking or any data sent to external servers
+	2.	Data Automatically Collected by Apple
+　Apple may automatically collect technical or diagnostic data such as device model, iOS version, crash logs, and usage duration.
+　Such data are governed by Apple’s Privacy Policy: https://www.apple.com/legal/privacy/
+　The developer has no control or access to this process.
+	3.	Data Storage
+　All app settings and playlist information are stored locally on the user’s device and are never transmitted externally.
+	4.	Contact
+　For inquiries regarding this application, please use the contact information listed on the App Store page.
+
+────────────────────────────
