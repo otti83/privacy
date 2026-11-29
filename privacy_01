@@ -14,9 +14,8 @@
 本アプリでは、機能の改善や利用傾向の把握を目的として、個人に紐づかない利用状況データを、ユーザーの同意を得た上で収集する場合があります。
 収集対象：利用された機能の種類、機能の利用回数などの統計情報。
 これらの情報を個人、アカウントまたは端末に紐づけず、再識別を試みることもありません。ユーザーが入力した内容やファイルの内容は利用状況分析の対象としません。
-収集・処理先：【分析サービス名または開発者の管理するサーバー。外部サービスの場合はプライバシーポリシーのURLも記載】
-保存期間：【実際の保存期間を記載】。保存期間終了後は削除または個人・端末との対応関係を持たない集計データとして保持します。
-ユーザーはアプリ内のプライバシー設定から利用状況の収集への同意を撤回でき、以後の収集を停止できます。既に個人や端末と対応づけられないデータは、個別に特定して削除することができない場合があります。削除に関するお問い合わせは末尾の連絡先までお願いいたします。
+利用状況データは、機能改善および利用傾向の分析に必要な範囲で保持します。
+ユーザーはアプリ内のプライバシー設定から利用状況の収集への同意を撤回でき、以後の収集を停止できます。収集済みの利用状況データは、個人、アカウントまたは端末に紐づけていないため、特定のユーザーのデータを識別して個別に削除することはできません。
 
 3. 広告配信
 本アプリは広告を表示せず、広告配信ネットワークや広告配信用SDKを使用しません。広告目的のトラッキングも行いません。
@@ -44,9 +43,8 @@ The developer does not independently collect, retain, or sell information throug
 With the user's consent, the App may collect usage information that is not linked to individuals, in order to improve its features and understand usage patterns.
 Data collected: statistics such as the types of features used and how often they are used.
 This information is not linked to individuals, accounts, or devices, and we do not attempt to re-identify users. User-entered content and file contents are excluded from usage analytics.
-Data recipient and processor: [Specify the analytics provider or developer-operated server. Include the provider's privacy policy URL if applicable.]
-Retention period: [Specify the actual retention period.] After this period, the data is deleted or retained only as aggregate statistics that cannot be associated with individuals or devices.
-Users may withdraw their consent in the App's privacy settings to stop further usage analytics collection. Data that can no longer be associated with an individual or device may not be identifiable for individual deletion. For deletion inquiries, please use the contact information below.
+Usage analytics data is retained as necessary to improve app features and analyze usage trends.
+Users may withdraw their consent in the App's privacy settings to stop further usage analytics collection. Previously collected usage analytics data is not linked to individuals, accounts, or devices. Therefore, it is not possible to identify and individually delete data associated with a particular user.
 
 3. Advertising
 The App does not display advertisements or use advertising networks or advertising SDKs. It does not engage in tracking for advertising purposes.
