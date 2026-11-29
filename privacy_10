@@ -1,0 +1,68 @@
+プライバシーポリシー / Privacy Policy
+最終更新日：2026年11月29日 / Last Updated: November 29, 2026
+
+────────────────────────────
+
+【日本語】
+
+本プライバシーポリシーは、本アプリにおける情報の取り扱いについて説明します。
+
+1. 開発者による情報収集
+開発者は、本アプリを通じて氏名、メールアドレス、電話番号、アカウント情報など、ユーザー個人を識別するための情報を独自に収集・保存・販売することはありません。
+
+2. アプリの利用状況の収集
+開発者は、アプリ内で利用された機能、利用回数、操作履歴などの利用状況を独自に収集・分析しません。個人に紐づかない利用統計についても収集しません。
+
+3. 広告配信および第三者によるデータ収集
+本アプリでは、Googleが提供する広告配信サービス「Google AdMob」を利用しています。
+広告の配信、効果測定、不正防止、サービス改善等のため、Google Mobile Ads SDKがIPアドレス、概略位置情報、広告識別子（IDFA）等の端末識別子、広告の表示・操作情報、アプリ操作情報、クラッシュログやパフォーマンス情報等を収集し、Googleや広告配信に関係する第三者が処理する場合があります。Cookieその他の識別技術が使用される場合もあります。
+収集・利用される情報は、端末の設定、同意状況、地域および広告配信の設定によって異なります。Appleの定義するトラッキングを行う場合は、事前にApp Tracking Transparencyによる許可を求めます。ユーザーはiOSの「設定」→「プライバシーとセキュリティ」→「トラッキング」で許可を変更できます。適用される場合は、アプリ内の広告プライバシー設定から広告に関する同意を変更・撤回できます。
+トラッキングを許可しない場合でも、広告の表示やトラッキングを伴わない広告関連データの処理が行われる場合があります。
+Googleによるデータの利用、保存、削除については、以下をご参照ください。
+Google プライバシーポリシー：https://policies.google.com/privacy?hl=ja
+Google サービスを使用するサイトやアプリから収集した情報の利用：https://policies.google.com/technologies/partner-sites?hl=ja
+Googleによるデータの管理・削除：https://myaccount.google.com/
+
+4. Appleによるデータ収集
+Appleは、App StoreやiOSの標準機能を通じて、端末情報、OSバージョン、クラッシュログ、使用状況などを、ユーザーの設定等に応じて収集する場合があります。開発者はAppleから提供される統計・診断情報を確認できる場合がありますが、Appleによるデータ収集自体を管理するものではありません。詳細はAppleのプライバシーポリシーをご参照ください。
+https://www.apple.com/jp/legal/privacy/
+
+5. データの保存・削除
+アプリの設定等の端末内データは、アプリの機能に必要な範囲で保持されます。ユーザーはアプリの削除等により端末内のアプリデータを削除できます。ただし、OSのバックアップ等に保持されたデータについては、それぞれの設定から管理してください。 Googleが処理するデータはGoogleのポリシーに従います。
+
+6. お問い合わせ・変更
+本アプリのプライバシーに関するお問い合わせは、App Storeに掲載されているサポート情報または開発者の連絡先までお願いいたします。本ポリシーは必要に応じて更新し、変更内容は本ページに掲載します。
+
+────────────────────────────
+
+【English】
+
+This Privacy Policy describes how information is handled in this application (the “App”).
+
+1. Information Collected by the Developer
+The developer does not independently collect, retain, or sell information through the App for the purpose of identifying individual users, such as names, email addresses, phone numbers, or account information.
+
+2. App Usage Analytics
+The developer does not independently collect or analyze information about feature usage, usage frequency, or interaction history within the App, including usage statistics that are not linked to individuals.
+
+3. Advertising and Third-Party Data Collection
+The App uses Google AdMob, an advertising service provided by Google.
+For ad delivery, measurement, fraud prevention, and service improvement, the Google Mobile Ads SDK may collect information including IP addresses, approximate location, device identifiers such as the advertising identifier (IDFA), ad impressions and interactions, app interaction information, crash logs, and performance information. Google and other parties involved in ad delivery may process this information. Cookies or similar identification technologies may also be used.
+Data collection and use depend on device settings, consent, region, and advertising configuration. If the App engages in tracking as defined by Apple, it will first request permission through App Tracking Transparency. Users may change this permission in iOS Settings > Privacy & Security > Tracking. Where applicable, users may also change or withdraw advertising consent in the App's ad privacy settings.
+Even if tracking permission is denied, ads may still be displayed and advertising-related data may still be processed without tracking.
+For Google's data use, retention, and deletion practices, please refer to:
+Google Privacy Policy: https://policies.google.com/privacy?hl=en
+How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites?hl=en
+Google data controls and deletion: https://myaccount.google.com/
+
+4. Data Collected by Apple
+Apple may collect device information, OS version, crash reports, and usage information through standard App Store and iOS services, depending on the user's settings and other applicable conditions. The developer may receive statistics and diagnostic reports made available by Apple but does not control Apple's collection of data. For details, see Apple's Privacy Policy:
+https://www.apple.com/legal/privacy/
+
+5. Data Storage and Deletion
+Local app data, including settings, is retained as needed for the App's functionality. Users may delete local app data by removing the App. Data retained in OS backups or similar services should be managed through the relevant settings. Data processed by Google is subject to Google’s policies.
+
+6. Contact and Changes
+For questions about the privacy practices of the App, please use the support information or developer contact listed on the App Store. This policy may be updated as necessary, and changes will be published on this page.
+
+────────────────────────────
