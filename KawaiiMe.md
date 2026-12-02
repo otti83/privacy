@@ -1,6 +1,6 @@
 # Kawaii Me — Privacy Policy / プライバシーポリシー
 
-Last updated: December 1, 2026 / 最終更新日：2026年12月1日
+Last updated: December 2, 2026 / 最終更新日：2026年12月2日
 
 This policy applies to the iOS / iPadOS app "Kawaii Me" (the "App").
 本ポリシーは iOS / iPadOS アプリ「Kawaii Me」(以下「本アプリ」) に適用されます。
@@ -15,7 +15,7 @@ This policy applies to the iOS / iPadOS app "Kawaii Me" (the "App").
 
 - Your photos and face data are processed only on your device. They are never sent to any server.
 - The App needs no account, and the developer collects no personal information.
-- The App shows ads from Google AdMob. Ads use advertising data only (section 3), never your photos or face data.
+- The App shows non-personalized ads from Google AdMob and does not track you. Ads use advertising data only (section 3), never your photos or face data.
 
 ### 2. Face Data Privacy
 
@@ -29,7 +29,15 @@ This policy applies to the iOS / iPadOS app "Kawaii Me" (the "App").
 
 ### 3. Advertising (Google AdMob)
 
-Advertising data is separate from face data. The Google Mobile Ads SDK may send Google information such as IP address, device identifiers, and ad views and taps, to deliver and measure ads. The App never gives the SDK your photos or face data, and it does not ask for tracking permission, so the advertising identifier (IDFA) is not used. Where the law requires it, Google's consent message is shown before ads are requested; you can change your choice in Settings → Ad privacy settings. See the Google Privacy Policy: https://policies.google.com/privacy
+Advertising data is separate from face data.
+
+- **Non-personalized ads only:** the App asks Google to serve only non-personalized ads, chosen from context (such as the app and coarse, IP-based location), not from your past activity or a profile. The App also turns off Google's publisher first-party identifier.
+- **No tracking:** the App does not track you as Apple defines it: it does not link data from the App with other companies' data for targeted advertising or ad measurement, and does not share it with data brokers. It does not ask for tracking permission, so the advertising identifier (IDFA) is not used.
+- **What the Google Mobile Ads SDK sends to Google:** information such as IP address (used for coarse location), a device identifier other than the IDFA, ad views and taps, and performance and crash information, used to deliver ads, prevent fraud, limit how often an ad is shown, and produce aggregate reports. Install attribution uses Apple's SKAdNetwork, which does not identify you.
+- **Your photos and face data are never given to the SDK.**
+- **No consent prompt:** because the App does not track you or personalize ads, it shows no tracking or ad-consent prompt. In the EEA, the UK and Switzerland, Google may therefore show only limited ads or no ads. Where US state privacy laws give you the right to opt out, Settings shows "Ad privacy settings".
+
+See the Google Privacy Policy: https://policies.google.com/privacy and how Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
 
 ### 4. Other information
 
@@ -52,7 +60,7 @@ Changes to this policy are published on this page with a new "Last updated" date
 
 - 写真と顔データは端末内だけで処理します。サーバーには一切送信しません。
 - アカウントは不要で、開発者は個人情報を収集しません。
-- 本アプリは Google AdMob の広告を表示します。広告が使うのは広告関連データだけで (第 3 項)、写真や顔データは使いません。
+- 本アプリは Google AdMob の非パーソナライズ広告を表示し、トラッキングは行いません。広告が使うのは広告関連データだけで (第 3 項)、写真や顔データは使いません。
 
 ### 2. 顔データのプライバシー
 
@@ -66,7 +74,15 @@ Changes to this policy are published on this page with a new "Last updated" date
 
 ### 3. 広告 (Google AdMob)
 
-広告関連データは顔データとは別のものです。Google Mobile Ads SDK は、広告の配信と効果測定のために、IP アドレス、端末の識別子、広告の表示・タップなどの情報を Google に送信する場合があります。本アプリが SDK に写真や顔データを渡すことはありません。トラッキングの許可を求めないため、広告識別子 (IDFA) は使われません。法令上必要な地域では、広告をリクエストする前に Google の同意メッセージを表示します。選択は、設定 →「広告のプライバシー設定」から変更できます。Google プライバシーポリシー: https://policies.google.com/privacy?hl=ja
+広告関連データは顔データとは別のものです。
+
+- **非パーソナライズ広告のみ:** 本アプリは Google に非パーソナライズ広告だけを配信するよう設定しています。広告は、過去の行動やプロフィールではなく、文脈 (アプリや、IP アドレスに基づくおおまかな地域など) で選ばれます。また、Google のパブリッシャー ファーストパーティ ID をオフにしています。
+- **トラッキングなし:** 本アプリは、Apple の定義するトラッキング (本アプリのデータを他社のデータと結び付けてターゲティング広告や広告効果測定に使うこと、データブローカーに共有すること) を行いません。トラッキングの許可を求めないため、広告識別子 (IDFA) は使われません。
+- **Google Mobile Ads SDK が Google に送信する情報:** IP アドレス (おおまかな地域の判定に使用)、IDFA 以外の端末の識別子、広告の表示・タップ、性能・クラッシュの情報など。広告の配信、不正防止、同じ広告の表示回数の制限、集計レポートに使われます。インストールの計測には、個人を特定しない Apple の SKAdNetwork を使います。
+- **写真や顔データを SDK に渡すことはありません。**
+- **同意画面なし:** トラッキングもパーソナライズもしないため、トラッキングや広告の同意を求める画面は表示しません。そのため、欧州経済領域・英国・スイスでは、Google が制限付きの広告のみを表示するか、広告を表示しない場合があります。米国の州のプライバシー法でオプトアウトの権利がある場合は、設定に「広告のプライバシー設定」が表示されます。
+
+Google プライバシーポリシー: https://policies.google.com/privacy?hl=ja 、Google のサービスを使用するアプリから収集した情報の Google による使用: https://policies.google.com/technologies/partner-sites?hl=ja
 
 ### 4. その他の情報
 
